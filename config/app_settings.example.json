@@ -1,0 +1,17 @@
+{
+  "user_nickname": "用户",
+  "pet_role": "桌宠",
+  "model_preset": "deepseek-chat",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "save_api_key": false,
+  "system_prompt": "",
+  "bubble_duration_seconds": 10,
+  "max_bubbles": 3,
+  "memory_limit_chars": 8000,
+  "double_click_action": "memo",
+  "proactive_message_enabled": false,
+  "proactive_message_interval_seconds": 1800,
+  "web_search_enabled": false,
+  "web_search_max_results": 3
+}
